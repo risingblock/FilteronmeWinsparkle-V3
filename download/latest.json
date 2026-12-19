@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "version": "3.0.16",
-  "url": "https://github.com/risingblock/FilteronmeWinsparkle-V3/releases/download/3.0.16/Filteronme-3.0.16.msi",
-  "sha256": "04bca5a1283d7349c3affaff27c3bd4c6d82513af91708df7646901872f0ba68",
-  "size": 153255936,
+  "version": "3.0.17",
+  "url": "https://github.com/risingblock/FilteronmeWinsparkle-V3/releases/download/3.0.17/Filteronme-3.0.17.msi",
+  "sha256": "53ef253494688ab4a49f4baa58b6f71af7ff12686a81ba21e318b5a412305260",
+  "size": 153182208,
   "signer": "Filter Software LLC",
   "minStub": "1.0.0",
   "fullInstallerPage": "https://www.filteronme.com/download-windows"
